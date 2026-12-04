@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Harness Notepad is a Windows engineering workbench in development for turning reviewed specifications into tested code.">
+  <title>Harness Notepad — From specification to reviewed code</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell masthead">
+    <a class="brand" href="./"><img src="./icon.svg" width="34" height="34" alt="">Harness Notepad</a>
+    <nav aria-label="Main navigation"><a href="#workflow">Workflow</a><a href="#availability">Availability</a></nav>
+  </header>
+  <main id="main">
+    <section class="shell hero" aria-labelledby="intro">
+      <div>
+        <p class="eyebrow">Windows engineering workbench</p>
+        <h1 id="intro">From specification to <em>reviewed code.</em></h1>
+        <p class="lede">Define what should change, let specialist coding agents work through the task, and review the result alongside the evidence before deciding what ships.</p>
+        <a class="button" href="#workflow">Explore the workflow</a>
+      </div>
+      <figure class="workbench">
+        <div class="window-bar"><span aria-hidden="true">▦</span> Illustrative task</div>
+        <div class="window-body">
+          <p class="eyebrow">Acceptance criterion</p>
+          <h2>Reject an empty title</h2>
+          <p>Saving an untitled note shows a validation message and keeps the draft open.</p>
+          <dl>
+            <div><dt>Coder</dt><dd>Validation added</dd></div>
+            <div><dt>QA</dt><dd>Acceptance check passed</dd></div>
+            <div><dt>Reviewer</dt><dd>Change checked against spec</dd></div>
+          </dl>
+          <p class="handoff"><span aria-hidden="true">◇</span> Ready for human review</p>
+        </div>
+        <figcaption>Example of the intended review workflow.</figcaption>
+      </figure>
+    </section>
+    <section id="workflow" class="band">
+      <div class="shell section">
+        <h2>Keep the specification in view.</h2>
+        <div class="steps">
+          <article><h3>Define the change</h3><p>Start with a reviewed specification and acceptance criteria that describe what success looks like.</p></article>
+          <article><h3>Build and check</h3><p>A Manager agent delegates work to specialists. QA and review can send a change back for repair and fresh checks.</p></article>
+          <article><h3>Decide what ships</h3><p>Review the proposed change, test evidence and outstanding findings before approving it.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="availability" class="shell section availability">
+      <div><p class="eyebrow">Availability</p><h2>In development.</h2></div>
+      <div><p>Harness Notepad is planned for the Microsoft Store. The current headless prototype exercises specialist agents with a scripted local model and demonstrates how failed checks lead to repair and another review.</p>
+      <p>The desktop interface and live AI generation are still in development. There is no public download yet.</p></div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Harness Notepad</span><span>This website has no analytics or sign-up form.</span></footer>
+</body>
+</html>
